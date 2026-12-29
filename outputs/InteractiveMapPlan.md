@@ -44,7 +44,9 @@ Due 3.1.2027. The graded work is Section 7.8. All code stays in `assignment7.ipy
 - Interface cell: a `HousingExplorer` class, created and returned by `launch_explorer`.
 - One new cell at the end saves the two PNG snapshots from the interface, then resets it.
 - The income slider moves in steps of 0.1, plus the exact dataset minimum and maximum.
-- The 7.5 demo function was left unimplemented; it is not part of the submission.
+- Added later at my request: the 7.5 histogram demo, which rejects bin counts that are not positive integers.
+- Added later at my request: a multi-colour price scale (yellow to dark purple) so the coast stands out more.
+- The clicked cell now has a black and white outline, visible on every colour.
 
 ## Checks performed (by the coding agent)
 - All code cells ran in order in a fresh Jupyter kernel with the `widget` backend, without errors.
@@ -53,9 +55,13 @@ Due 3.1.2027. The graded work is Section 7.8. All code stays in `assignment7.ipy
 - The filtered result matched an independent exact-arithmetic calculation in all 250 nonempty cells.
 - Simulated mouse events: cell click, empty cell, click outside the grid, age slider, Reset, click ignored in pan mode.
 - Details followed filter changes, and the colour scale stayed fixed. Both PNGs were inspected visually.
+- Histogram demo: a tiny input, invalid bin counts, unchanged input, and bars summing to 20,640.
+- After the colour change, the notebook and the checks above were run again without errors.
 
 ## Checks performed (by me, in the live widget)
 - Both sliders, cell clicks, pan/zoom and Reset were tried by hand and all worked.
+- They were tried again after the colour change, and all worked.
+- The 7.5 histogram was displayed and checked by eye.
 
 ## Remaining limitations
 - The live widget was tried by hand only on one Windows computer; other systems were not tested.
